@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, ChevronRight, FlaskConical, LayoutGrid, ScrollText, Tag } from "lucide-react";
+import { ArrowRight, BookOpen, ChevronRight, FlaskConical, LayoutGrid, Play, ScrollText, Tag } from "lucide-react";
 import { GROUPS, REPO_URL, getSkills } from "@/lib/skills";
+import { TRY_ONLINE_URL } from "@/lib/site";
 import { BrandMark, GitHubMark } from "./icons";
 import { StarCount } from "./client";
 
@@ -43,6 +44,9 @@ function Header() {
       <div className="flex items-center gap-2">
         <a href={REPO_URL} className={`${btn.base} ${btn.secondary} hidden md:inline-flex`}>
           <GitHubMark className="size-3.5" /> GitHub <StarCount />
+        </a>
+        <a href={TRY_ONLINE_URL} target="_blank" rel="noopener noreferrer" className={`${btn.base} ${btn.secondary}`}>
+          <Play className="size-3.5" /> Try online
         </a>
         <a href={`${REPO_URL}#installation-30-second-setup`} className={`${btn.base} ${btn.primary}`}>
           Install
@@ -114,6 +118,7 @@ function Sidebar({ current }: { current?: string }) {
         <div className="mt-6">
           <SideLabel>Resources</SideLabel>
           <ul className="space-y-px">
+            <li><a className={`${row} ${rowIdle}`} href={TRY_ONLINE_URL} target="_blank" rel="noopener noreferrer"><Play className="size-3.5" /> Try online</a></li>
             <li><a className={`${row} ${rowIdle}`} href={REPO_URL}><GitHubMark className="size-3.5" /> Source code</a></li>
             <li><a className={`${row} ${rowIdle}`} href={`${REPO_URL}/tree/main/evals`}><FlaskConical className="size-3.5" /> Evals and results</a></li>
             <li><a className={`${row} ${rowIdle}`} href={`${REPO_URL}/blob/main/CHANGELOG.md`}><Tag className="size-3.5" /> Changelog</a></li>

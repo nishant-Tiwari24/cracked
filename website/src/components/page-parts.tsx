@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Star } from "lucide-react";
 import { REPO, REPO_URL } from "@/lib/skills";
+import { TRY_ONLINE_URL } from "@/lib/site";
 import { CopyIconButton, CopyPageButton, ShareButton, Toc } from "./client";
 import { btn, monoLabel } from "./shell";
 
@@ -88,6 +89,13 @@ export function InstallBlock({ label = "Install this skill", command, then, sour
         <CopyIconButton text={command} />
       </div>
       <p className="mt-2.5 text-[13px] text-fg-muted">{then}</p>
+      <p className="mt-1.5 text-[13px] text-fg-muted">
+        Or{" "}
+        <a href={TRY_ONLINE_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          try cracked online in the browser
+        </a>{" "}
+        without local setup.
+      </p>
     </section>
   );
 }

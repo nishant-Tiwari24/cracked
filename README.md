@@ -19,7 +19,9 @@
 
 Agent skills for tech placements and coding interviews. Straight from your terminal.
 
-**[cracked-skills.vercel.app](https://cracked-skills.vercel.app)**: browse every skill, and search 470+ companies' most-asked questions.
+**[cracked-skills.vercel.app](https://cracked-skills.vercel.app)**: browse every skill, and search 470+ companies' most-asked questions — or [run a mock interview or resume roast online](https://socialistic.ai/en/skill/cracked-5391f6?utm_source=github&utm_medium=readme&utm_campaign=20261204-niche-ai-sim-tools&utm_content=hyperlink) straight from the browser.
+
+[![Try cracked on Socialistic](https://socialistic.ai/api/embed/cracked-5391f6?lang=en)](https://socialistic.ai/en/skill/cracked-5391f6?utm_source=github&utm_medium=readme&utm_campaign=20261204-niche-ai-sim-tools&utm_content=badge)
 
 **cracked** turns Claude Code, Codex, Cursor, GitHub Copilot or Gemini CLI into your **interviewer, coach and career team**: company-wise mock DSA interviews for Google, Amazon, Microsoft, Flipkart and 470+ more; timed online assessments graded against hidden test cases; system design and HR rounds; a brutal resume roast with an ATS score; and a prep plan built from your real weak spots.
 

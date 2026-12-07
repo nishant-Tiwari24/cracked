@@ -6,7 +6,7 @@ import { Shell, monoLabel } from "@/components/shell";
 import { BrandMark, iconFor } from "@/components/icons";
 import { AuthorRow, ContentWithToc, InstallBlock, MetaLine, PageHeader, installAll } from "@/components/page-parts";
 import { CompanySearch } from "@/components/company-search";
-import { asset } from "@/lib/site";
+import { TRY_ONLINE_URL, asset } from "@/lib/site";
 
 const scorecard = `cracked · /mock-interview · 2026-11-06
 Find a Free Slot (medium)
@@ -178,7 +178,7 @@ export default function Home() {
           <h3>Where does my data go?</h3>
           <p>Nowhere. It&apos;s plain Markdown in <span className="chip">~/.cracked/</span> on your machine. No account, no server, no tracking.</p>
           <h3>Which agent should I use?</h3>
-          <p>Any agent with shell access gets the full experience, because mock interviews, OAs and SQL questions execute code. Voice mode uses Claude Code&apos;s <span className="chip">/voice</span>.</p>
+          <p>Any agent with shell access gets the full experience, because mock interviews, OAs and SQL questions execute code. Voice mode uses Claude Code&apos;s <span className="chip">/voice</span>. To test the workflow before installing locally, you can also <a href={TRY_ONLINE_URL} target="_blank" rel="noopener noreferrer">try cracked online in the browser</a>.</p>
         </div>
       </ContentWithToc>
     </Shell>
